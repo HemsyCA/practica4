@@ -1,0 +1,13 @@
+# Ejecutables y binarios compilados
+*.exe
+*.out
+*.o
+*.obj
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración local / entorno
+.vscode/
+.idea/
